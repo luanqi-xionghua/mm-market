@@ -1,0 +1,9 @@
+{
+  "name": "mm-modeling",
+  "version": "1.0.0",
+  "description": "数学建模竞赛：赛题分析（comp-prob-analysis）与建模（comp-modeling），移植自 Modex 3.0.2，适配 Windows 上的 Claude Code",
+  "author": { "name": "luanqi-xionghua" },
+  "license": "MIT",
+  "keywords": ["数学建模", "modeling", "mathematical-modeling", "competition", "MCM", "APMCM"]
+}
+

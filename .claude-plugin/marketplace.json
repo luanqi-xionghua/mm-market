@@ -1,0 +1,12 @@
+{
+  "name": "mm-market",
+  "owner": { "name": "luanqi-xionghua" },
+  "description": "数学建模竞赛 Claude Code 插件市场",
+  "plugins": [
+    {
+      "name": "mm-modeling",
+      "source": "./plugins/mm-modeling",
+      "description": "数学建模竞赛：赛题分析 + 建模（移植自 Modex 3.0.2）"
+    }
+  ]
+}
